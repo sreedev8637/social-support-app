@@ -1,0 +1,46 @@
+{
+    "appTitle":"طلب الدعم الاجتماعي",
+    "next":"التالي", 
+    "back":"السابق", 
+    "submit":"إرسال الطلب", 
+    "language":"اللغة",
+    "english":"الإنجليزية", 
+    "arabic":"العربية", 
+    "helpMeWrite":"ساعدني في الكتابة",
+    "required":"هذا الحقل مطلوب",
+    "step1":"المعلومات الشخصية", 
+    "step2":"معلومات الأسرة والمالية", 
+    "step3":"وصف الحالة",
+    "progress":"الخطوة {{current}} من {{total}}",
+    "personal":{ 
+        "name":"الاسم الكامل", 
+        "id":"الهوية الوطنية", 
+        "dob":"تاريخ الميلاد", 
+        "gender":"الجنس", 
+        "address":"العنوان", 
+        "city":"المدينة", 
+        "state":"الولاية / الإمارة", 
+        "country":"الدولة", 
+        "phone":"الهاتف", 
+        "email":"البريد الإلكتروني" 
+    },
+    "family":{ 
+        "maritalStatus":"الحالة الاجتماعية", 
+        "dependents":"عدد المعالين", 
+        "employmentStatus":"حالة التوظيف", 
+        "monthlyIncome":"الدخل الشهري", 
+        "housingStatus":"حالة السكن" 
+    },
+    "situation":{ 
+        "currentFinancial":"الوضع المالي الحالي", 
+        "employmentCircumstances":"ظروف التوظيف", 
+        "reasonForApplying":"سبب التقديم" 
+    },
+    "suggestion":"الاقتراح", 
+    "accept":"قبول", 
+    "discard":"تجاهل", 
+    "cancel":"إلغاء", 
+    "generate":"إنشاء", 
+    "generating":"جارٍ الإنشاء..."
+}
+

@@ -1,0 +1,45 @@
+{
+    "appTitle": "Social Support Application",
+    "next": "Next", 
+    "back": "Back", 
+    "submit": "Submit Application", 
+    "language": "Language",
+    "english": "English", 
+    "arabic": "Arabic", 
+    "helpMeWrite": "Help Me Write",
+    "required": "This field is required",
+    "step1": "Personal Information", 
+    "step2": "Family & Financial Information", 
+    "step3": "Situation Descriptions",
+    "progress": "Step {{current}} of {{total}}",
+    "personal": { 
+        "name":"Full Name", 
+        "id":"National ID", 
+        "dob":"Date of Birth", 
+        "gender":"Gender", 
+        "address":"Address", 
+        "city":"City", 
+        "state":"State / Emirate", 
+        "country":"Country", 
+        "phone":"Phone", 
+        "email":"Email" 
+    },
+    "family": { 
+        "maritalStatus":"Marital Status", 
+        "dependents":"Number of Dependents", 
+        "employmentStatus":"Employment Status", 
+        "monthlyIncome":"Monthly Income", 
+        "housingStatus":"Housing Status" 
+    },
+    "situation": { 
+        "currentFinancial":"Current Financial Situation", 
+        "employmentCircumstances":"Employment Circumstances", 
+        "reasonForApplying":"Reason for Applying" 
+    },
+    "suggestion":"Suggestion", 
+    "accept":"Accept", 
+    "discard":"Discard", 
+    "cancel":"Cancel", 
+    "generate":"Generate", 
+    "generating":"Generating..."
+}
